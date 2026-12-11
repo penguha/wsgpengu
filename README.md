@@ -6,7 +6,7 @@ A single static page (no build step). Files:
 - `pengu-method.zip` the FPS Method extension people download from the page (replace it when you update the extension)
 - `pengu-checker.zip` the standalone checker extension, same checker that's bundled inside the method, packaged on its own (replace it when you update the checker)
 - `pfp.png`, `favicon.png` your profile picture and tab icon
-- `vercel.json` security headers and image caching
+- `vercel.json` security headers, image caching and the `/method` redirect to https://pengumethod.vercel.app/
 
 ## Deploy on Vercel
 
