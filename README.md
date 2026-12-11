@@ -3,7 +3,8 @@
 A single static page (no build step). Files:
 
 - `index.html` the page (HTML, CSS and JS in one file)
-- `pengu-method.zip` the extension people download from the page (replace it when you update the extension)
+- `pengu-method.zip` the FPS Method extension people download from the page (replace it when you update the extension)
+- `pengu-checker.zip` the standalone checker extension, same checker that's bundled inside the method, packaged on its own (replace it when you update the checker)
 - `pfp.png`, `favicon.png` your profile picture and tab icon
 - `vercel.json` security headers and image caching
 
@@ -27,7 +28,7 @@ Vercel dashboard > your project > Settings > Domains > Add.
 
 ## Editing
 - Links: the two `href="https://www.tiktok.com/..."` lines in `index.html`.
-- New extension version: replace `pengu-method.zip` with the new zip (keep the same name) and redeploy.
+- New extension version: replace `pengu-method.zip` and/or `pengu-checker.zip` with the new zip (keep the same names) and redeploy.
 - Text: search for `4K` and `120` in `index.html`.
 - Profile picture: replace `pfp.png` (keep a square image) and `favicon.png`.
 - Typewriter words: the `words` array near the bottom of `index.html`.

@@ -137,6 +137,8 @@
   .how ol { margin: 0; padding: 0 18px 16px 38px; color: #c9c9c9; font-size: 14px; line-height: 1.6; }
   .how li + li { margin-top: 4px; }
   .how b { color: #fff; font-weight: 600; }
+  .how .note { margin: 0; padding: 0 18px 16px 18px; color: var(--mut); font-size: 12.5px; }
+  .link.dl:hover > svg { transform: translateY(2px); }
   .how[open] ol { animation: rise .45s var(--ease) both; }
 
   footer { margin-top: 8px; color: #666; font-size: 12px; text-align: center; letter-spacing: .04em; }
@@ -186,6 +188,23 @@
         <li>Click <b>Load unpacked</b> and pick the unzipped <b>pengu-method</b> folder.</li>
         <li>Open TikTok Studio, go to Upload and flip the switch on.</li>
       </ol>
+    </details>
+
+    <a class="link dl" href="pengu-checker.zip" download="pengu-checker.zip">
+      <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span>
+      <span class="txt"><b>Pengu Checker</b><small>Just the checker circle, on its own extension</small></span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>
+    </a>
+
+    <details class="how">
+      <summary>How to install the checker</summary>
+      <ol>
+        <li>Unzip <b>pengu-checker.zip</b>.</li>
+        <li>Open <b>chrome://extensions</b> (or <b>brave://extensions</b>) and turn on <b>Developer mode</b>.</li>
+        <li>Click <b>Load unpacked</b> and pick the unzipped <b>pengu-checker</b> folder.</li>
+        <li>Open any TikTok video and press play to see the round checker button.</li>
+      </ol>
+      <p class="note">Already have Pengu Method installed? It includes the checker — you don't need this one too.</p>
     </details>
 
     <nav class="links" aria-label="Links">
