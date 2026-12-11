@@ -102,7 +102,7 @@
   .ticks::after { content: ""; position: absolute; inset: 0 auto 0 0; width: 26%; background: linear-gradient(90deg, transparent, #fff, transparent); mix-blend-mode: overlay; animation: sweep 2s linear infinite; }
   .go { display: flex; align-items: center; justify-content: space-between; margin-top: 4px; padding-top: 12px; border-top: 1px solid var(--line); font: 700 15px/1 var(--display); }
   .go svg { transition: transform .3s var(--spring); }
-  .feat:hover .go svg { transform: translate(3px, -3px); }
+  .feat:hover .go svg { transform: translateY(3px); }
 
   /* links */
   .links { display: flex; flex-direction: column; gap: 10px; }
@@ -126,12 +126,25 @@
   .link:hover > svg { transform: translate(2px, -2px); opacity: 1; }
   a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
 
+
+  /* install steps */
+  .how { background: var(--glass); border: 1px solid var(--line); border-radius: 18px; transition: background .3s ease, border-color .3s ease; }
+  .how[open] { background: var(--glass-hi); }
+  .how summary { display: flex; align-items: center; justify-content: space-between; padding: 14px 18px; font: 700 15px/1.2 var(--display); cursor: pointer; list-style: none; }
+  .how summary::-webkit-details-marker { display: none; }
+  .how summary::after { content: "+"; font-size: 20px; line-height: 1; color: var(--mut); transition: transform .3s var(--spring); }
+  .how[open] summary::after { transform: rotate(45deg); }
+  .how ol { margin: 0; padding: 0 18px 16px 38px; color: #c9c9c9; font-size: 14px; line-height: 1.6; }
+  .how li + li { margin-top: 4px; }
+  .how b { color: #fff; font-weight: 600; }
+  .how[open] ol { animation: rise .45s var(--ease) both; }
+
   footer { margin-top: 8px; color: #666; font-size: 12px; text-align: center; letter-spacing: .04em; }
 
   /* entrance: everything ends fully visible */
   .id h1, .id .handle, .type, .feat, .link, footer { animation: rise .7s var(--ease) both; }
   .id h1 { animation-delay: .15s; } .id .handle { animation-delay: .2s; } .type { animation-delay: .26s; }
-  .feat { animation-delay: .32s; }
+  .feat { animation-delay: .32s; } .how { animation: rise .7s var(--ease) .38s both; }
   .link:nth-child(1) { animation-delay: .42s; } .link:nth-child(2) { animation-delay: .5s; }
   footer { animation-delay: .58s; }
   @keyframes rise { from { opacity: 0; transform: translateY(14px); } }
@@ -156,14 +169,24 @@
       <p class="type" aria-label="4K, 120 fps"><span id="tw" aria-hidden="true">4K · 120 FPS</span><span class="caret" aria-hidden="true"></span></p>
     </header>
 
-    <a class="feat" href="https://www.tiktok.com/@wsgpengu" target="_blank" rel="noopener noreferrer">
+    <a class="feat" href="pengu-method.zip" download="pengu-method.zip">
       <span class="tag">Featured</span>
       <span class="ft">FPS Method</span>
-      <span class="fd">Upload to TikTok in 4K at 120 fps.</span>
+      <span class="fd">Upload to TikTok in 4K at 120 fps. Chrome and Brave extension.</span>
       <span class="chips"><b>4K</b><b>120 fps</b></span>
       <span class="ticks" aria-hidden="true"></span>
-      <span class="go">See it on TikTok <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      <span class="go">Download the method <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></span>
     </a>
+
+    <details class="how">
+      <summary>How to install</summary>
+      <ol>
+        <li>Unzip <b>pengu-method.zip</b>.</li>
+        <li>Open <b>chrome://extensions</b> (or <b>brave://extensions</b>) and turn on <b>Developer mode</b>.</li>
+        <li>Click <b>Load unpacked</b> and pick the unzipped <b>pengu-method</b> folder.</li>
+        <li>Open TikTok Studio, go to Upload and flip the switch on.</li>
+      </ol>
+    </details>
 
     <nav class="links" aria-label="Links">
       <a class="link" href="https://www.tiktok.com/@wsgpengu" target="_blank" rel="noopener noreferrer">

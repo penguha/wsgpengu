@@ -3,6 +3,7 @@
 A single static page (no build step). Files:
 
 - `index.html` the page (HTML, CSS and JS in one file)
+- `pengu-method.zip` the extension people download from the page (replace it when you update the extension)
 - `pfp.png`, `favicon.png` your profile picture and tab icon
 - `vercel.json` security headers and image caching
 
@@ -25,7 +26,8 @@ Log in when it asks, accept the defaults, and it prints your live URL.
 Vercel dashboard > your project > Settings > Domains > Add.
 
 ## Editing
-- Links: the three `href="https://www.tiktok.com/..."` lines in `index.html`.
+- Links: the two `href="https://www.tiktok.com/..."` lines in `index.html`.
+- New extension version: replace `pengu-method.zip` with the new zip (keep the same name) and redeploy.
 - Text: search for `4K` and `120` in `index.html`.
 - Profile picture: replace `pfp.png` (keep a square image) and `favicon.png`.
 - Typewriter words: the `words` array near the bottom of `index.html`.
